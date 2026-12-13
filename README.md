@@ -1,6 +1,6 @@
 # Pocket Ledger
 
-Private, Android-first personal expense tracker. The app keeps transactions and analysis on-device and does not initiate UPI payments or ask for banking credentials.
+Android-first personal expense tracker. The app keeps transactions and analysis on-device and does not initiate UPI payments or ask for banking credentials.
 
 ## Current app slice
 
